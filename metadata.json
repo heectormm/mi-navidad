@@ -1,0 +1,6 @@
+{
+  "name": "Paseo de Navidad",
+  "description": "Paseo interactivo 3D al atardecer por una calle colonial iluminada con arcos góticos, montaña nevada, fuegos artificiales y música navideña.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
